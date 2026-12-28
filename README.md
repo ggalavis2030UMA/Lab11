@@ -4,9 +4,9 @@
 
 ## Identificación (completa antes del primer ejercicio)
 
-- **Nombre y apellido:**
-- **Fecha:**
-- **URL del repositorio:**
+- **Nombre y apellido: Gabriel Galavis
+- **Fecha: 23/11/26
+- **URL del repositorio: https://github.com/ggalavis2030UMA/Lab11.git
 
 ## Objetivos
 
